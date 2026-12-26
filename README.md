@@ -1,4 +1,4 @@
-# 💧 Water Quality Analysis and Complaint Management System
+# Water Quality Analysis and Complaint Management System
 
 An integrated web-based application designed to monitor and analyze water quality while providing an efficient platform for users to register and track water-related complaints.
 
